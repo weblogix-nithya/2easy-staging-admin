@@ -4,6 +4,7 @@ import {
   faClock,
   faFileInvoiceDollar,
   faGaugeSimpleHigh,
+  faTicket,
   faTruckRampBox,
   faUser,
   faUserLock,
@@ -26,6 +27,7 @@ import Quote from "pages/admin/quotes/quotes";
 import Rctis from "pages/admin/rctis/index";
 import Users from "pages/admin/users/index";
 import VehicleHire from "pages/admin/vehicle-hires";
+import ItSystem from "pages/admin/it-system/index";
 // import Vendors from "pages/admin/vendors/index";
 const Profile = dynamic(() => import('pages/admin/profile'), {
   ssr: false,
@@ -211,6 +213,18 @@ const routes: IRoute[] = [
   //   isCompany: false,
   //   isPrivate: true,
   // },
+  {
+    name: "IT System",
+    title: "IT System",
+    layout: "/admin",
+    icon: <FontAwesomeIcon icon={faTicket} className="mr-1" />,
+    path: "/it-system",
+    component: ItSystem,
+    sidebar: true,
+    isAdmin: true,
+    isCompany: false,
+    isPrivate: false,
+  },
   {
     name: "Profile",
     layout: "/admin",
